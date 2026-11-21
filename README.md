@@ -236,13 +236,13 @@ Designing Data-Intensive Applications (Martin Kleppmann)
 
 ## GPU Programming
 
-## Advacned Math
+## Advanced Math
 - [ ] Multilinear Algebra
   - [ ] [Linear Algebra Done Wrong](https://sites.google.com/a/brown.edu/sergei-treil-homepage/linear-algebra-done-wrong)
   - [ ] [Linear Algebra Done Right](https://linear.axler.net/LADR4e.pdf)
   - [ ] [Lectures on Geometrical Anatomy of Theoretical Physics | Frederic Schuller](https://www.youtube.com/playlist?list=PLPH7f_7ZlzxTi6kS4vCmv4ZKm9u8g5yic)
 
-## Core Physics and Quantum Physics
+## Astrophysics and Quantum Physics
 - [Quantum Mechanics - For the Love of Physics](https://youtube.com/playlist?list=PLRN3HroZGu2mCtdalEmZAM2nr1xBWAtUn&si=ILqSXavYcaTNvbJ8)
 - Feynmann Lecture on Physics
 - Physics Projects
