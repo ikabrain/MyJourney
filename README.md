@@ -119,6 +119,8 @@ MAIN PROJECT: Take part in 3 hackathons + win one; 3 FOSS projects!
 - [ ] [**Maths for ML**](https://mml-book.github.io/book/mml-book.pdf)
 - [ ] Econometrics
 - [ ] Proofs & Discrete Mathematics
+  - [ ] Lean programming language
+  - [ ] Mathlib for Lean
 - [ ] Information Theory
 - [ ] PRACTICAL: [Python Programming And Numerical Methods: A Guide For Engineers And Scientists](https://pythonnumericalmethods.studentorg.berkeley.edu/)
 
@@ -243,6 +245,7 @@ Designing Data-Intensive Applications (Martin Kleppmann)
   - [ ] [Lectures on Geometrical Anatomy of Theoretical Physics | Frederic Schuller](https://www.youtube.com/playlist?list=PLPH7f_7ZlzxTi6kS4vCmv4ZKm9u8g5yic)
 
 ## Astrophysics and Quantum Physics
+- [ ] Physlib for lean
 - [Quantum Mechanics - For the Love of Physics](https://youtube.com/playlist?list=PLRN3HroZGu2mCtdalEmZAM2nr1xBWAtUn&si=ILqSXavYcaTNvbJ8)
 - Feynmann Lecture on Physics
 - Physics Projects
