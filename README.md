@@ -229,6 +229,16 @@ Designing Data-Intensive Applications (Martin Kleppmann)
 - [CampusX RL Crash Course](https://www.youtube.com/playlist?list=PLKnIA16_RmvbMK0_fdp0DZHZKm4Q1slAB)
 - https://pclub.in/roadmap/2025/11/01/RL-Roadmap
 ## Agentic AI
+## Harness Engineering
+MAIN PROJECT: How can I build my own Claude Code from scratch, for astronomers?
+
+- [ ] MINI-PROJECT: Agent loop in plain Python (model asks for a tool -> code runs it -> result goes back -> repeat)
+- [ ] MINI-PROJECT: File and shell tools, with permission prompts and a sandbox
+- [ ] MINI-PROJECT: Context management (truncate, summarise, save notes to disk)
+- [ ] MINI-PROJECT: Evals using 10 astronomy tasks with checkable answers
+- [ ] PROJECT: Astronomy tools (catalogue queries with `astroquery`, FITS files with `astropy`, plots)
+
+SHIP: One real astronomer uses it on a real task
 
 ## RESEARCH INTERNSHIP
 - [ ] [The Turing Way](https://book.the-turing-way.org/) for reproducible research
