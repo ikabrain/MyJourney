@@ -106,6 +106,7 @@ MAIN PROJECT: Take part in 3 hackathons + win one; 3 FOSS projects!
   - [ ] PROJECT: 
   - [ ] PRACTICAL: [Linear Algebra for Machine Learning](https://youtube.com/playlist?list=PLRDl2inPrWQW1QSWhBU0ki-jq_uElkh2a)
   - [ ] GATE: ...
+- [ ] COmbinatorics 
 - [ ] Probability and Statistics
   - [ ] [Harvard's Stat110](https://stat110.hsites.harvard.edu/)
   - [ ] [Intro to Descriptive Statistics](https://www.udacity.com/course/intro-to-descriptive-statistics--ud827)
@@ -121,6 +122,7 @@ MAIN PROJECT: Take part in 3 hackathons + win one; 3 FOSS projects!
 - [ ] Proofs & Discrete Mathematics
   - [ ] Lean programming language
   - [ ] Mathlib for Lean
+- [ ] Graph Theory 
 - [ ] Information Theory
 - [ ] PRACTICAL: [Python Programming And Numerical Methods: A Guide For Engineers And Scientists](https://pythonnumericalmethods.studentorg.berkeley.edu/)
 
