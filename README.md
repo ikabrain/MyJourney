@@ -204,6 +204,7 @@ MAIN PROJECT: Get one research paper published
 - **Keras + Projects:** [Deep Learning with Python](https://sourestdeeds.github.io/pdf/Deep%20Learning%20with%20Python.pdf)
 - Bayesian Methods for Hackers + Probabilistic Deep Learning
 - **GenAI:** [Generative Deep Learning](https://urn.ub.unibe.ch/urn:ch:slsp:zbz:9781098134181:ihv:pdf)
+- [Rebuilding PyTorch from Scratch](https://blog.pgmesa.com/series/rebuilding-pytorch/)
 COLD EMAIL: 
 
 
